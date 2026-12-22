@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>採色 Caise</title>
+<meta name="claude:search" content="採色是一款讓家長與孩子一起玩的顏色收集手機 App 與兒童手環介面原型。用相機吸取真實世界的顏色、收集手繪小生物、在圖鑑展示櫃擺放收藏，並玩色彩謎語、灰色之森打怪物與灰色俄羅斯方塊三種合作遊戲，手機與手環畫面同步連動。畫面為淺灰底、萊姆綠按鈕與黑色描邊的手繪風格。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="stage"><div id="phone"><div id="view"></div><div id="layer"></div><div id="toast"></div></div><div id="watch"></div></div>
+<button id="vt" aria-label="切換手機／手環"><span id="vti"></span><i id="vtd"></i></button>
+<input id="fileCam" type="file" accept="image/*" capture="environment" hidden>
+<script src="lib/peerjs.min.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/jsQR.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
